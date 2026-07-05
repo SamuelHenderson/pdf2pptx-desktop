@@ -1,0 +1,46 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache/build files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build/distribution output
+build/
+dist/
+*.egg-info/
+
+# PyInstaller output
+*.manifest
+*.log
+
+# Usually ignore PyInstaller spec files at first.
+# Later, if you customize the .spec file for packaging, commit it.
+*.spec
+
+# Environment/config secrets
+.env
+.env.*
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# App output/test conversion files
+*.pptx
+*.tmp
+*.bak
+
+# VSCode user-specific settings
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
